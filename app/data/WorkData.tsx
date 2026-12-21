@@ -142,7 +142,7 @@ export const WorkHistory: WorkHistoryType = [
         position: "Software Applications Developer II",
         contractType: "full-time",
         location: "College Station, Texas, USA",
-        start: createDateUTC("2024-04-01"),
+        start: createDateUTC("2022-04-11"),
         content: [
           "Promoted to Software Developer II to lead the development of a mission-critical data infrastructure for monitoring international border crossings (US-Mexico).",
           "Architected a high-throughput ingestion engine using multithreaded Python to process real-time UDP streams from 100+ WiFi, Bluetooth, and RFID sensors, handling thousands of concurrent data packets per minute.",
