@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
-import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import NavbarScrollHandler from "@/components/NavBarScrollHandler";
+import type { Metadata } from 'next';
+import './globals.css';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+import NavbarScrollHandler from '@/components/NavBarScrollHandler';
 
 export const metadata: Metadata = {
-  title: "Hector S. Lazcano",
+  title: 'Hector S. Lazcano',
   description:
     "Hector S. Lazcano's personal portfolio. Full Stack Developer (TypeScript, React, Next.js, Python) currently pursuing an MSc in Computer Science with Artificial Intelligence at the University of Hertfordshire.",
 };
@@ -39,13 +39,7 @@ export default function RootLayout({
             className="absolute bottom-0 h-full w-[120%] -left-[10%] wave-animation-l"
           >
             <defs>
-              <linearGradient
-                id="waveGradient"
-                x1="0%"
-                y1="0%"
-                x2="90%"
-                y2="0%"
-              >
+              <linearGradient id="waveGradient" x1="0%" y1="0%" x2="90%" y2="0%">
                 <stop offset="0%" stopColor="#0c4a6e" />
                 <stop offset="50%" stopColor="#0284c7" />
                 <stop offset="100%" stopColor="#0369a1" />

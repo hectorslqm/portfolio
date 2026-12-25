@@ -1,11 +1,11 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect } from 'react';
 
 const Typewriter = ({
   text,
   speed = 100,
   showCursor = true,
-  cursorChar = "_",
-  delay = 0
+  cursorChar = '_',
+  delay = 0,
 }: {
   text: string;
   speed?: number;
@@ -13,7 +13,7 @@ const Typewriter = ({
   cursorChar?: string;
   delay?: number;
 }) => {
-  const [displayed, setDisplayed] = useState("");
+  const [displayed, setDisplayed] = useState('');
   const [isTyping, setIsTyping] = useState(true);
   const [showCursorState, setShowCursorState] = useState(false);
   const [prevText, setPrevText] = useState(text);
@@ -22,7 +22,7 @@ const Typewriter = ({
   // as recommended by React instead of calling setState inside an effect)
   if (prevText !== text) {
     setPrevText(text);
-    setDisplayed("");
+    setDisplayed('');
     setIsTyping(true);
     setShowCursorState(false);
   }
@@ -71,9 +71,7 @@ const Typewriter = ({
         <span
           className={`inline-block ${isTyping ? 'animate-pulse' : 'animate-ping'}`}
           style={{
-            animation: isTyping
-              ? 'blink 1s infinite'
-              : 'blink 0.5s infinite'
+            animation: isTyping ? 'blink 1s infinite' : 'blink 0.5s infinite',
           }}
         >
           {cursorChar}
@@ -81,8 +79,14 @@ const Typewriter = ({
       )}
       <style jsx>{`
         @keyframes blink {
-          0%, 50% { opacity: 1; }
-          51%, 100% { opacity: 0; }
+          0%,
+          50% {
+            opacity: 1;
+          }
+          51%,
+          100% {
+            opacity: 0;
+          }
         }
       `}</style>
     </span>

@@ -1,5 +1,5 @@
 'use client';
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from 'react';
 
 type AnimationDirection = 'up' | 'down' | 'left' | 'right' | 'fade';
 
@@ -15,10 +15,7 @@ interface RevealOnScrollProps {
   direction?: AnimationDirection;
 }
 
-const RevealOnScroll: React.FC<RevealOnScrollProps> = ({ 
-  children, 
-  direction = 'up' 
-}) => {
+const RevealOnScroll: React.FC<RevealOnScrollProps> = ({ children, direction = 'up' }) => {
   const ref = useRef<HTMLDivElement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -26,11 +23,11 @@ const RevealOnScroll: React.FC<RevealOnScrollProps> = ({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setIsVisible(true); 
+          setIsVisible(true);
           observer.unobserve(entry.target);
         }
       },
-      { threshold: .1 }
+      { threshold: 0.1 },
     );
 
     const currentRef = ref.current;
@@ -42,8 +39,8 @@ const RevealOnScroll: React.FC<RevealOnScrollProps> = ({
   }, []);
 
   const getAnimationClasses = () => {
-    const baseClasses = "transition-all duration-250 ease-out transform";
-    
+    const baseClasses = 'transition-all duration-250 ease-out transform';
+
     if (isVisible) {
       return `${baseClasses} opacity-100 translate-x-0 translate-y-0 scale-100`;
     }
@@ -53,10 +50,7 @@ const RevealOnScroll: React.FC<RevealOnScrollProps> = ({
   };
 
   return (
-    <div
-      ref={ref}
-      className={getAnimationClasses()}
-    >
+    <div ref={ref} className={getAnimationClasses()}>
       {children}
     </div>
   );

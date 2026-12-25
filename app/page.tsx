@@ -1,10 +1,10 @@
-"use client";
-import React from "react";
-import Link from "next/link";
-import Typewriter from "@/utils/Typewriter";
-import Image from "next/image";
-import WorkTimeline from "@/components/WorkTimeLine";
-import RevealOnScroll from "@/utils/RevealOnScroll";
+'use client';
+import React from 'react';
+import Link from 'next/link';
+import Typewriter from '@/utils/Typewriter';
+import Image from 'next/image';
+import WorkTimeline from '@/components/WorkTimeLine';
+import RevealOnScroll from '@/utils/RevealOnScroll';
 
 export default function HomePage() {
   const startYear = 2018;
@@ -14,46 +14,42 @@ export default function HomePage() {
   const mainTextParagraphs = [
     () => (
       <div className="text-white">
-        Hi, I&apos;m Héctor, a Full Stack Developer passionate about turning
-        complex ideas into scalable, reliable, and user-centered software
-        solutions. <br />
-        I&apos;m currently studying an online{" "}
-        <b>MSc in Computer Science with Artificial Intelligence</b> at the
-        University of Hertfordshire. Artificial Intelligence at the University
-        of Hertfordshire.
+        Hi, I&apos;m Héctor, a Full Stack Developer passionate about turning complex ideas into
+        scalable, reliable, and user-centered software solutions. <br />
+        I&apos;m currently studying an online{' '}
+        <b>MSc in Computer Science with Artificial Intelligence</b> at the University of
+        Hertfordshire. Artificial Intelligence at the University of Hertfordshire.
       </div>
     ),
     () => (
       <div className="text-slate-400">
-        I help companies build and scale modern applications that are not only
-        high-performance but also maintainable in the long run. My work bridges
-        the gap between business goals and technical execution, making sure
-        products are both effective and enjoyable to use.
+        I help companies build and scale modern applications that are not only high-performance but
+        also maintainable in the long run. My work bridges the gap between business goals and
+        technical execution, making sure products are both effective and enjoyable to use.
       </div>
     ),
   ];
 
   const cards = [
     {
-      title: "My Experience",
+      title: 'My Experience',
       description: () => (
         <>
-          With over <strong>{yearsOfExperience}</strong> years of experience in
-          frontend and backend development, I specialize in{" "}
-          <strong>TypeScript</strong>, <strong>React</strong>,{" "}
-          <strong>Next.js</strong>, <strong>Python</strong>,{" "}
-          <strong>Java</strong>, and <strong>SQL/NoSQL</strong> databases.
-          <br />I love designing responsive interfaces, optimizing data
-          workflows, and architecting cloud-ready, scalable systems.
+          With over <strong>{yearsOfExperience}</strong> years of experience in frontend and backend
+          development, I specialize in <strong>TypeScript</strong>, <strong>React</strong>,{' '}
+          <strong>Next.js</strong>, <strong>Python</strong>, <strong>Java</strong>, and{' '}
+          <strong>SQL/NoSQL</strong> databases.
+          <br />I love designing responsive interfaces, optimizing data workflows, and architecting
+          cloud-ready, scalable systems.
         </>
       ),
     },
     {
-      title: "My Mission",
+      title: 'My Mission',
       description: () => (
         <>
-          I’m on a mission to help teams move faster, ship better code, and
-          deliver real value through technology that lasts.
+          I’m on a mission to help teams move faster, ship better code, and deliver real value
+          through technology that lasts.
         </>
       ),
     },
@@ -111,10 +107,7 @@ export default function HomePage() {
             <RevealOnScroll direction="right">
               <div className="mb-8">
                 {mainTextParagraphs.map((paragraph, index) => (
-                  <div
-                    key={index}
-                    className="text-2xl leading-relaxed text-justify"
-                  >
+                  <div key={index} className="text-2xl leading-relaxed text-justify">
                     <br />
                     {paragraph()}
                   </div>
@@ -205,10 +198,10 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {[
-                { skill: "Frontend Development", percentage: 75 },
-                { skill: "Backend Development", percentage: 100 },
-                { skill: "Database Management", percentage: 80 },
-                { skill: "UI/UX Design", percentage: 75 },
+                { skill: 'Frontend Development', percentage: 75 },
+                { skill: 'Backend Development', percentage: 100 },
+                { skill: 'Database Management', percentage: 80 },
+                { skill: 'UI/UX Design', percentage: 75 },
               ].map((item, index) => (
                 <div key={index} className="mb-4">
                   <div className="flex justify-between mb-1">
@@ -233,10 +226,10 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {[
-                { skill: "Spanish", percentage: 100 },
-                { skill: "English", percentage: 90 },
-                { skill: "Polish", percentage: 20 },
-                { skill: "German", percentage: 15 },
+                { skill: 'Spanish', percentage: 100 },
+                { skill: 'English', percentage: 90 },
+                { skill: 'Polish', percentage: 20 },
+                { skill: 'German', percentage: 15 },
               ].map((item, index) => (
                 <div key={index} className="mb-4">
                   <div className="flex justify-between mb-1">

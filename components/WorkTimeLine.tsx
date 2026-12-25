@@ -1,25 +1,20 @@
-import React from "react";
-import { WorkHistory } from "@/app/data/WorkData"; // Adjust import path as needed
-import RevealOnScroll from "@/utils/RevealOnScroll";
+import React from 'react';
+import { WorkHistory } from '@/app/data/WorkData'; // Adjust import path as needed
+import RevealOnScroll from '@/utils/RevealOnScroll';
 
 const WorkTimeline: React.FC = () => {
   // Sort work history from most recent to oldest
   const sortedWorkHistory = [...WorkHistory].sort((a, b) => {
     const latestPositionA = a.positions[a.positions.length - 1];
     const latestPositionB = b.positions[b.positions.length - 1];
-    return (
-      new Date(latestPositionB.start).getTime() -
-      new Date(latestPositionA.start).getTime()
-    );
+    return new Date(latestPositionB.start).getTime() - new Date(latestPositionA.start).getTime();
   });
 
   return (
     <div className="max-w-4xl px-4 md:px-6 mx-auto">
       <div className="relative border-l-4 border-yellow-500 pl-6">
         {sortedWorkHistory.map((company) => {
-          const allPositionsEnded = company.positions.every(
-            (position) => position.end,
-          );
+          const allPositionsEnded = company.positions.every((position) => position.end);
 
           return (
             <RevealOnScroll key={company.company}>
@@ -27,7 +22,7 @@ const WorkTimeline: React.FC = () => {
                 {/* Timeline dot */}
                 <div
                   className={`absolute -left-[calc(2.5rem)] top-[-12] w-7 h-7 rounded-full 
-                                    ${allPositionsEnded ? "bg-slate-500 group-hover:bg-gray-600" : "bg-green-500 group-hover:bg-green-600"} 
+                                    ${allPositionsEnded ? 'bg-slate-500 group-hover:bg-gray-600' : 'bg-green-500 group-hover:bg-green-600'} 
                                     transition-colors flex items-center justify-center`}
                 >
                   <div className="w-3 h-3 bg-white rounded-full"></div>
@@ -89,15 +84,15 @@ const WorkTimeline: React.FC = () => {
                             <div className="flex justify-around space-x-8">
                               <p className="text-sm text-gray-100">
                                 <span suppressHydrationWarning>
-                                  {position.start.toLocaleDateString("en-US", {
-                                    month: "numeric",
-                                    year: "numeric",
+                                  {position.start.toLocaleDateString('en-US', {
+                                    month: 'numeric',
+                                    year: 'numeric',
                                   })}
                                 </span>
                                 <span suppressHydrationWarning>
                                   {position.end
-                                    ? ` - ${position.end.toLocaleDateString("en-US", { month: "numeric", year: "numeric" })}`
-                                    : " - Present"}
+                                    ? ` - ${position.end.toLocaleDateString('en-US', { month: 'numeric', year: 'numeric' })}`
+                                    : ' - Present'}
                                 </span>
                               </p>
                               {position.location && (
