@@ -18,7 +18,7 @@ export default function HomePage() {
         scalable, reliable, and user-centered software solutions. <br />
         I&apos;m currently studying an online{' '}
         <b>MSc in Computer Science with Artificial Intelligence</b> at the University of
-        Hertfordshire. Artificial Intelligence at the University of Hertfordshire.
+        Hertfordshire.
       </div>
     ),
     () => (
@@ -55,14 +55,10 @@ export default function HomePage() {
     },
   ];
 
-  //TODO: Add a section with my main tech stack
-  // const myStack = [
-  //   "JavaScript", "TypeScript", "Java", "Python", "React", "NextJS", "NodeJS", "Flask", "SQL", "NoSQL", "MongoDB", "PostgreSQL", "Azure", "Git", "CI/CD"
-  // ]
   return (
     <div className="min-h-dvh">
       {/* Hero Section with Photo on Right */}
-      <section className="from-sky-950 to-black bg-gradient-to-tl via-[1%] via-sky-900 mt-[-6rem] pt-29">
+      <section className="from-sky-950 to-black bg-linear-to-tr via-1% via-sky-900 mt-[-6rem] pt-29">
         <div className="mx-auto px-4 md:px-6 max-w-[110rem] flex flex-col md:flex-row md:items-start justify-between gap-2">
           <div className="w-full pb-4">
             <h1 className="text-6xl font-bold mb-4 leading-tight text-white">
@@ -70,14 +66,14 @@ export default function HomePage() {
                 <span className="text-yellow-400">
                   <Typewriter text="Full-Stack" />
                 </span>
-                <span className="absolute left-2 -bottom-0 w-full h-4 bg-yellow-400 opacity-80 blur-md animate-pulse" />
+                <span className="absolute left-2 bottom-0 w-full h-4 bg-yellow-400 opacity-80 blur-md animate-pulse" />
               </span>
               <span> </span>
               <span className="inline-block relative">
                 <span className="text-white">
                   <Typewriter text=" Developer" delay={1600} />
                 </span>
-                <span className="absolute left-2 -bottom-0 w-full h-4 bg-white opacity-80 blur-md animate-pulse" />
+                <span className="absolute left-2 bottom-0 w-full h-4 bg-white opacity-80 blur-md animate-pulse" />
               </span>
             </h1>
             <div className="w-full">
@@ -96,7 +92,6 @@ export default function HomePage() {
                         sizes="250rem"
                         width={0}
                         height={0}
-                        priority
                       />
                     </RevealOnScroll>
                   </div>
@@ -170,7 +165,7 @@ export default function HomePage() {
       </section>
 
       {/* Experience*/}
-      <section className="from-gray-50 to-gray-300 bg-gradient-to-b border-t-8 border-yellow-400 mb-18">
+      <section className="from-gray-50 to-gray-300 bg-linear-to-b border-t-8 border-yellow-400 mb-18">
         <div className="mx-auto px-4 md:px-6 max-w-[110rem] py-8 w-full">
           <div className="text-slate-900">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -209,7 +204,7 @@ export default function HomePage() {
                   </div>
                   <div className="w-full bg-gray-700 rounded-full h-2">
                     <div
-                      className="bg-gradient-to-r from-yellow-400 to-white h-2 rounded-full animate-pulse"
+                      className="bg-linear-to-r from-yellow-400 to-white h-2 rounded-full animate-pulse"
                       style={{ width: `${item.percentage}%` }}
                     ></div>
                   </div>
@@ -237,7 +232,7 @@ export default function HomePage() {
                   </div>
                   <div className="w-full bg-gray-700 rounded-full h-2">
                     <div
-                      className="bg-gradient-to-r from-yellow-400 to-white h-2 rounded-full animate-pulse"
+                      className="bg-linear-to-r from-yellow-400 to-white h-2 rounded-full animate-pulse"
                       style={{ width: `${item.percentage}%` }}
                     ></div>
                   </div>

@@ -36,7 +36,7 @@ function Navbar() {
   return (
     <nav
       id="navbar"
-      className="mt-4 rounded-full px-8 py-4 fixed w-full max-w-[110rem] flex flex-wrap shadow-sm shadow-black backdrop-blur-xs z-50 bg-slate-900/90"
+      className="mt-4 rounded-full px-8 py-4 fixed w-full max-w-[110rem] flex flex-wrap shadow-sm shadow-black z-50 border border-white/15 bg-white/10 backdrop-blur-md backdrop-brightness-30"
     >
       {/* Large Screen*/}
       <div className="hidden flex-grow lg:flex lg:items-center lg:w-auto space-x-4">
@@ -55,6 +55,12 @@ function Navbar() {
             className="block lg:inline-block lg:mt-0 font-bold text-slate-200 hover:text-yellow-500 hover:font-light"
           >
             Projects
+          </Link>
+          <Link
+            href="/blog"
+            className="block lg:inline-block lg:mt-0 font-bold text-slate-200 hover:text-yellow-500 hover:font-light"
+          >
+            Blog
           </Link>
           <Link
             href="/contact"
@@ -84,7 +90,7 @@ function Navbar() {
 
         {/* Small screen menu */}
         <div
-          className={`bg-gray-900/90 absolute left-0 top-full mt-0.5 shadow-xl rounded-lg py-2 px-4 w-36 ml-0.5 z-50 border-1 border-yellow-500 transition-all duration-300 ${
+          className={`bg-slate-900/95 absolute left-0 top-full mt-0.5 shadow-xl rounded-lg py-2 px-4 w-36 ml-0.5 z-50 border-1 border-yellow-500 transition-all duration-300 ${
             isMenuOpen ? 'block opacity-100 translate-y-0' : 'hidden opacity-0 -translate-y-2'
           }`}
         >
@@ -95,6 +101,14 @@ function Navbar() {
             aria-label="Open Projects"
           >
             Projects
+          </Link>
+          <Link
+            href="/blog"
+            className="block text-sm py-2 text-slate-400 hover:text-white"
+            onClick={closeMenu}
+            aria-label="Open Blog"
+          >
+            Blog
           </Link>
           <Link
             href="/contact"

@@ -63,15 +63,6 @@ function Footer() {
           </p>
           <p>
             <Link
-              href="tel:+19793262670"
-              className="hover:text-white transition-colors"
-              aria-label="Call Phone Number"
-            >
-              +1 (979) 3 26 26 70
-            </Link>
-          </p>
-          <p>
-            <Link
               href="mailto:hectorslqm@gmail.com"
               className="hover:text-white transition-colors"
               aria-label="Send Email to hectorslqm@gmail.com"
@@ -79,11 +70,7 @@ function Footer() {
               hectorslqm@gmail.com
             </Link>
           </p>
-          <p>
-            <Link href="https://maps.app.goo.gl/sG7Anx8cqFj4pmaK6" aria-label="Location">
-              College Station, TX
-            </Link>
-          </p>
+          <p>Texas</p>
         </div>
       </div>
     </footer>
